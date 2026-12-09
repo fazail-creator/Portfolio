@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osuman Fazail — Full-Stack & Backend Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Osuman Fazail — Full-Stack Developer building with FastAPI + Python as a single shared backend, TypeScript + React with Vite for web, and React Native + Expo for iOS/Android."
+  />
+  <meta name="author" content="Osuman Fazail" />
+
+  <meta property="og:title" content="Osuman Fazail — Full-Stack & Cross-Platform Developer" />
+  <meta
+    property="og:description"
+    content="FastAPI + Python shared backend, TypeScript + React (Vite) for web, and React Native + Expo for iOS/Android — plus MySQL, RBAC, Docker, and WCAG AAA inclusive engineering."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/osuman-portrait.jpg" />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230A0B08'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23C6EB24' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23C6EB24' font-family='sans-serif' font-weight='700' font-size='22'%3EOF%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Minimal Dark Studio Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-emblem" data-scroll-top aria-label="Osuman Fazail — Back to top">
+        <span class="emblem-ring" aria-hidden="true">OF</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#top" class="nav-link is-active" data-scroll-top>HOME</a>
+        <a href="#services" class="nav-link">SERVICES</a>
+        <a href="#projects" class="nav-link">PROJECTS</a>
+        <a href="#experience" class="nav-link">EXPERIENCE</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuToggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+      >
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="8" x2="20" y2="8"></line>
+          <line x1="4" y1="16" x2="20" y2="16"></line>
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-nav-list">
+        <a href="#top" class="mobile-nav-link" data-scroll-top>HOME</a>
+        <a href="#services" class="mobile-nav-link">SERVICES</a>
+        <a href="#projects" class="mobile-nav-link">PROJECTS</a>
+        <a href="#experience" class="mobile-nav-link">EXPERIENCE</a>
+        <a href="#contact" class="mobile-nav-link">CONTACT</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section (Dribbble-Inspired Portrait Left + Copy Right + Glass Stats Bar) -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-ambient" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-stage">
+          <!-- Left: Portrait blended cleanly into dark olive studio atmosphere -->
+          <div class="hero-portrait-wrap reveal">
+            <div class="portrait-halo" aria-hidden="true"></div>
+            <figure class="portrait-figure">
+              <img
+                src="assets/images/osuman-portrait.jpg"
+                alt="Portrait of Osuman Fazail wearing a crisp white shirt and navy waistcoat"
+                width="620"
+                height="720"
+                fetchpriority="high"
+              />
+            </figure>
+          </div>
+
+          <!-- Right: Bold Lime Greeting + Sculpted White Headline + Olive CTA -->
+          <div class="hero-copy reveal">
+            <p class="hero-greeting">Hello, I'm Osuman Fazail</p>
+            <h1 id="hero-heading" class="hero-title">Full-Stack Developer</h1>
+            <p class="hero-desc">
+              Building with <strong>FastAPI + Python</strong> as a single shared backend and
+              <strong>TypeScript + React</strong> across platforms — shipping to browsers with
+              <strong>Vite</strong> and to <strong>iOS &amp; Android with React Native + Expo</strong>,
+              backed by MySQL, RBAC, Docker, WCAG AAA inclusive design, and a BSc in Business
+              Information Systems.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn-olive">EXPLORE WORK</a>
+              <a href="#contact" class="btn-lime">CONTACT ME</a>
+              <button
+                type="button"
+                class="btn-text-link"
+                data-copy-email="fazailosuman@outlook.com"
+                aria-label="Copy email address fazailosuman@outlook.com"
+              >
+                Copy Email
+              </button>
+            </div>
+
+            <div class="hero-socials">
+              <a href="https://github.com/fazail-creator" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://www.linkedin.com/in/fazail-osuman-03a546299" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <span aria-hidden="true">·</span>
+              <span>Ghana · Available Worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Translucent Glass Stats Bar anchoring Hero -->
+        <dl class="stats-bar reveal" aria-label="Career milestones">
+          <div class="stat-item">
+            <dt>1st Place</dt>
+            <dd>Team Code6 Winner</dd>
+          </div>
+          <div class="stat-item">
+            <dt>2nd Runner-Up</dt>
+            <dd>CAREVIA Hackathon</dd>
+          </div>
+          <div class="stat-item">
+            <dt>BSc BIS</dt>
+            <dd>UDS Ghana Degree</dd>
+          </div>
+          <div class="stat-item">
+            <dt>4+</dt>
+            <dd>PSM I · PMA · IBM Certs</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Services Section (Centered Title + 3 Cards with Iconic Tilted Lime Centerplate) -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head-centered reveal">
+          <h2 id="services-heading" class="section-title">Services</h2>
+          <p class="section-subtitle">
+            One shared Python &amp; FastAPI backend powering TypeScript + React apps across web, iOS, and Android.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card-wrap reveal">
+            <div class="service-tilt-plate" aria-hidden="true"></div>
+            <div class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                  <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                  <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                  <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+                </svg>
+              </div>
+              <h3 class="service-title">Shared Backend &amp; APIs</h3>
+              <p class="service-copy">
+                Architecting <strong>FastAPI + Python</strong> as a single shared backend serving web
+                and mobile clients—backed by MySQL, REST APIs, server-side RBAC, automated tests,
+                and one-command Docker setups.
+              </p>
+            </div>
+          </article>
+
+          <!-- Center Featured Card with Permanent Signature Tilted Electric-Lime Backing -->
+          <article class="service-card-wrap service-card-wrap--featured reveal">
+            <div class="service-tilt-plate" aria-hidden="true"></div>
+            <div class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">Web &amp; Mobile Apps</h3>
+              <p class="service-copy">
+                Building with <strong>TypeScript + React</strong> as a shared frontend—shipping to
+                browsers with <strong>Vite</strong> and to <strong>iOS &amp; Android with React Native + Expo</strong>,
+                crafted for speed and WCAG AAA accessibility.
+              </p>
+            </div>
+          </article>
+
+          <article class="service-card-wrap reveal">
+            <div class="service-tilt-plate" aria-hidden="true"></div>
+            <div class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">ICT Systems &amp; Agile</h3>
+              <p class="service-copy">
+                Delivering Identity &amp; Access Management (IAM), secure endpoint networking, CBT
+                infrastructure readiness, and structured Agile/Scrum project execution (PSM I &amp; PMA).
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects (2x2 Rich Showcase Grid Inspired by Reference) -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head-centered reveal">
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Interact with the live previews or open any project to explore its clickable system architecture.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Card 1: Team Code6 -->
+          <article class="project-tile reveal">
+            <div class="project-visual project-visual--code6">
+              <div class="visual-top">
+                <span class="visual-pill visual-pill--lime">1ST PLACE · TEAM CODE6</span>
+                <div class="mini-seg" role="group" aria-label="Simulate RBAC user role">
+                  <button type="button" class="mini-seg-btn is-active" data-rbac-role="manager" aria-pressed="true">Manager</button>
+                  <button type="button" class="mini-seg-btn" data-rbac-role="consultant" aria-pressed="false">Consultant</button>
+                </div>
+              </div>
+
+              <div class="visual-metrics">
+                <div>
+                  <span class="visual-label">LOGGED HOURS</span>
+                  <p class="visual-number">142.5 <span>hrs</span></p>
+                </div>
+                <div class="visual-right">
+                  <span class="visual-label">CLIENT RATE (RBAC)</span>
+                  <p class="visual-rate" id="rbacRateDisplay">€120 / hr</p>
+                </div>
+              </div>
+
+              <div class="visual-bar">
+                <div class="visual-bar-head">
+                  <span>What-If Forecast (+12h)</span>
+                  <span class="lime-text">84% · Early Alert</span>
+                </div>
+                <div class="visual-track" aria-hidden="true">
+                  <span class="visual-fill" style="width: 76%"></span>
+                  <span class="visual-fill-warn" style="width: 8%"></span>
+                </div>
+              </div>
+              <p class="visual-note" id="rbacStatusDisplay">Manager role — full budget and rate scope active.</p>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Consultant Budget Tracker</h3>
+                <span class="project-date">Oct – Nov 2026</span>
+              </div>
+              <p class="project-desc">
+                Full-stack web app tracking consultant hours, days, and euros with early-warning
+                alerts, what-if forecasts, server-side RBAC protecting client rates, multi-language
+                support, automated tests, and one-command Docker setup.
+              </p>
+              <ul class="tech-pills">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>MySQL</li>
+                <li>RBAC</li>
+                <li>Docker</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-olive btn-sm" data-open-case="code6">
+                  INSPECT ARCHITECTURE
+                </button>
+                <a href="https://github.com/fazail-creator" target="_blank" rel="noopener noreferrer" class="lime-link">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: CAREVIA -->
+          <article class="project-tile reveal">
+            <div class="project-visual project-visual--carevia">
+              <div class="visual-top">
+                <span class="visual-pill visual-pill--lime">2ND RUNNER-UP · CAREVIA</span>
+                <div class="mini-seg" role="group" aria-label="Switch CAREVIA language">
+                  <button type="button" class="mini-seg-btn is-active" data-carevia-lang="en" aria-pressed="true">EN</button>
+                  <button type="button" class="mini-seg-btn" data-carevia-lang="dag" aria-pressed="false">Dagbani</button>
+                </div>
+              </div>
+
+              <div class="carevia-preview" id="careviaDemoCard">
+                <span class="visual-label" id="careviaKicker">DAILY FINANCIAL TRACK RECORD</span>
+                <p class="carevia-headline" id="careviaHeadline">Record today's business sales</p>
+                <p class="carevia-sub" id="careviaSub">
+                  Easy Read interface with Click-to-Voice audio guide and SMS flows for Deaf entrepreneurs.
+                </p>
+              </div>
+
+              <div class="visual-bottom-row">
+                <span class="visual-note">WCAG AAA · Deaf &amp; GSL SMS</span>
+                <button type="button" class="scale-chip" id="careviaScaleBtn" aria-pressed="false">
+                  Scale: 100%
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <h3>CAREVIA — Inclusive Digital Finance</h3>
+                <span class="project-date">Nov – Dec 2026</span>
+              </div>
+              <p class="project-desc">
+                Built for Northern Ghana Innovation Hackathon (UDS Tamale) to help entrepreneurs
+                with disabilities build financial track records with English/Dagbani switching,
+                Deaf &amp; GSL SMS flows, Click-to-Voice, WCAG AAA contrast, and 200% scaling.
+              </p>
+              <ul class="tech-pills">
+                <li>WCAG AAA</li>
+                <li>EN / Dagbani</li>
+                <li>GSL SMS</li>
+                <li>Click-to-Voice</li>
+                <li>Easy Read</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  href="https://carevia-azure.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-lime btn-sm"
+                >
+                  LAUNCH LIVE APP ↗
+                </a>
+                <button type="button" class="btn-olive btn-sm" data-open-case="carevia">
+                  ARCHITECTURE
+                </button>
+                <a href="https://github.com/fazail-creator/CAREVIA" target="_blank" rel="noopener noreferrer" class="lime-link">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-foot-link reveal">
+          <a href="https://github.com/fazail-creator" target="_blank" rel="noopener noreferrer" class="view-all-link">
+            VIEW MORE REPOSITORIES ON GITHUB ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Degree & Certifications (Dark Sleek Cards matching Dribbble Middle Band) -->
+    <section class="section section--tinted" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-head-centered reveal">
+          <h2 id="experience-heading" class="section-title">Experience &amp; Credentials</h2>
+          <p class="section-subtitle">
+            Academic foundation, institutional ICT experience, rural field research, and industry certifications.
+          </p>
+        </div>
+
+        <div class="experience-grid reveal">
+          <article class="exp-card">
+            <span class="exp-badge">MAY – JUL 2026</span>
+            <h3>ICT Intern</h3>
+            <p class="exp-org">University of Ghana College of Health Sciences (IAC, Korle-Bu)</p>
+            <p class="exp-copy">
+              Delivered Tier-1 technical triage, secure wireless endpoint configuration,
+              institutional IAM administration (provisioning, email support, credential resets), and
+              Sakai LMS Computer-Based Test workstation readiness.
+            </p>
+            <button type="button" class="exp-flow-link" data-open-case="ict">
+              Inspect Operations Flow ›
+            </button>
+          </article>
+
+          <article class="exp-card">
+            <span class="exp-badge">2023 &amp; 2024 COHORTS</span>
+            <h3>Research Assistant</h3>
+            <p class="exp-org">University for Development Studies, Ghana</p>
+            <p class="exp-copy">
+              Conducted rural community field research across Jun–Aug 2024 and Jul–Sep 2023—leading
+              survey administration, participant interviews, data collection, and field coordination.
+            </p>
+          </article>
+
+          <article class="exp-card exp-card--degree">
+            <span class="exp-badge exp-badge--lime">DEGREE</span>
+            <h3>BSc Business Information Systems</h3>
+            <p class="exp-org">University for Development Studies, Ghana</p>
+            <p class="exp-copy">
+              Bachelor of Science degree uniting software engineering, relational database systems,
+              cybersecurity fundamentals, and enterprise business systems analysis.
+            </p>
+          </article>
+        </div>
+
+        <!-- 4 Certification Pills -->
+        <div class="certs-strip reveal">
+          <div class="cert-pill-card">
+            <span class="cert-code">PSM I</span>
+            <div>
+              <strong>Professional Scrum Master I</strong>
+              <span>Agile &amp; Scrum Delivery</span>
+            </div>
+          </div>
+          <div class="cert-pill-card">
+            <span class="cert-code">PMA</span>
+            <div>
+              <strong>Project Management Associate</strong>
+              <span>Scope &amp; Execution</span>
+            </div>
+          </div>
+          <div class="cert-pill-card">
+            <span class="cert-code">IBM</span>
+            <div>
+              <strong>Fundamentals in Web Development</strong>
+              <span>Web Standards &amp; UI</span>
+            </div>
+          </div>
+          <div class="cert-pill-card">
+            <span class="cert-code">IBM</span>
+            <div>
+              <strong>Fundamentals of Cybersecurity</strong>
+              <span>Security &amp; IAM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Technical Skills Strip (Moved out of Featured Projects) -->
+        <div class="skills-band reveal" aria-label="Technical Skills">
+          <div class="skills-band-row">
+            <span class="skills-cat">Shared Backend &amp; Data</span>
+            <p class="skills-list">Python · FastAPI (Single Shared Backend) · REST APIs · MySQL · SQL · RBAC · Docker · Git · GitHub · CI/CD · Automated Testing</p>
+          </div>
+          <div class="skills-band-row">
+            <span class="skills-cat">Web &amp; Mobile Frontend</span>
+            <p class="skills-list">TypeScript · React · Vite (Web) · React Native · Expo (iOS &amp; Android) · HTML5 · CSS · JavaScript · Basic PHP · WCAG AAA UI/UX</p>
+          </div>
+          <div class="skills-band-row">
+            <span class="skills-cat">ICT Systems &amp; Security</span>
+            <p class="skills-list">Identity &amp; Access Management (IAM) · Cybersecurity Fundamentals · Network &amp; Wi-Fi Diagnostics · Sakai LMS · CBT Infrastructure · Tier-1 Triage</p>
+          </div>
+          <div class="skills-band-row">
+            <span class="skills-cat">Delivery &amp; Research</span>
+            <p class="skills-list">Agile · Scrum · Project Management · Rural Field Research · Communication · Problem Solving · Teamwork</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Iconic Dribbble CTA Banner ("Let's work together on your next project" + Lime Contact Button) -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner-top">
+            <div>
+              <h2 id="contact-heading" class="cta-title">
+                Let's work together on<br />your next project
+              </h2>
+              <p class="cta-sub">
+                Available for backend &amp; full-stack roles, freelance consulting builds, and
+                hackathon or innovation partnerships.
+              </p>
+            </div>
+            <div class="cta-banner-actions">
+              <a href="mailto:fazailosuman@outlook.com" class="btn-lime btn-lg">CONTACT</a>
+              <button type="button" class="btn-olive" data-copy-email="fazailosuman@outlook.com">
+                COPY EMAIL
+              </button>
+            </div>
+          </div>
+
+          <div class="cta-split">
+            <div class="contact-meta-list">
+              <div class="contact-meta-row">
+                <span class="meta-label">EMAIL</span>
+                <a href="mailto:fazailosuman@outlook.com" class="meta-val">fazailosuman@outlook.com</a>
+              </div>
+              <div class="contact-meta-row">
+                <span class="meta-label">PHONE / WHATSAPP</span>
+                <a href="tel:+233505544047" class="meta-val">+233 505 544 047</a>
+              </div>
+              <div class="contact-meta-row">
+                <span class="meta-label">LOCATION</span>
+                <span class="meta-val">Ghana · Remote Worldwide</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="meta-label">PROFILES</span>
+                <div class="meta-links">
+                  <a href="https://github.com/fazail-creator" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  <span aria-hidden="true">·</span>
+                  <a href="https://www.linkedin.com/in/fazail-osuman-03a546299" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-grid-two">
+                <div class="field">
+                  <label for="senderName">Name</label>
+                  <input type="text" id="senderName" name="name" placeholder="Your name" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="senderEmail">Email</label>
+                  <input type="email" id="senderEmail" name="email" placeholder="you@company.com" autocomplete="email" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inquiryType">Topic</label>
+                <select id="inquiryType" name="topic">
+                  <option value="Software Engineering Role">Backend / Full-Stack Engineering Role</option>
+                  <option value="Freelance / Consulting Project">Freelance or Consulting Project</option>
+                  <option value="Hackathon / Innovation Partnership">Hackathon or Innovation Collaboration</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="senderMessage">Message</label>
+                <textarea id="senderMessage" name="message" rows="3" placeholder="Tell me about your role, project scope, or timeline..." required></textarea>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn-lime">SEND MESSAGE</button>
+                <p class="form-note" id="formStatus" role="status" aria-live="polite">
+                  Drafts a pre-filled email to fazailosuman@outlook.com.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Centered Studio Footer (Dribbble Reference Rhythm) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#top" data-scroll-top>HOME</a>
+        <a href="#services">SERVICES</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Osuman Fazail. All rights reserved.</p>
+        <button type="button" class="back-top-btn" data-scroll-top>BACK TO TOP ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive System Architecture Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="caseDrawerBackdrop" hidden aria-hidden="true"></div>
+
+  <aside
+    class="case-drawer"
+    id="caseDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    hidden
+  >
+    <div class="drawer-header">
+      <div class="drawer-header-meta">
+        <span class="drawer-badge" id="drawerBadge">Case Study</span>
+        <span class="project-date" id="drawerPeriod"></span>
+      </div>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close case study">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="drawerBody" tabindex="0">
+      <p class="drawer-category" id="drawerCategory"></p>
+      <h2 class="drawer-title" id="drawerTitle"></h2>
+      <p class="drawer-subtitle" id="drawerSubtitle"></p>
+
+      <dl class="drawer-metrics" id="drawerMetrics"></dl>
+
+      <section class="drawer-section" aria-labelledby="archHeading">
+        <div class="arch-head">
+          <h3 id="archHeading" class="drawer-section-title">Interactive System Architecture</h3>
+          <span class="arch-hint">CLICK ANY NODE TO INSPECT</span>
+        </div>
+        <p class="arch-caption" id="archCaption"></p>
+
+        <div class="arch-canvas-wrap">
+          <svg id="archSvg" class="arch-svg" role="img" aria-label="Interactive system architecture diagram"></svg>
+        </div>
+
+        <div class="node-inspector" id="nodeInspector" aria-live="polite">
+          <div class="inspector-top">
+            <span class="inspector-tag" id="inspectorTag"></span>
+            <span class="inspector-role" id="inspectorRole"></span>
+          </div>
+          <h4 class="inspector-title" id="inspectorTitle"></h4>
+          <p class="inspector-detail" id="inspectorDetail"></p>
+          <ul class="inspector-highlights" id="inspectorHighlights"></ul>
+        </div>
+      </section>
+
+      <section class="drawer-section drawer-two-col">
+        <div class="drawer-box">
+          <h3 class="drawer-section-title">The Challenge</h3>
+          <p id="drawerProblem"></p>
+        </div>
+        <div class="drawer-box">
+          <h3 class="drawer-section-title">The Solution</h3>
+          <p id="drawerSolution"></p>
+        </div>
+      </section>
+
+      <section class="drawer-section">
+        <h3 class="drawer-section-title">Key Engineering Decisions</h3>
+        <div class="decisions-grid" id="drawerDecisions"></div>
+      </section>
+
+      <section class="drawer-section drawer-footer">
+        <ul class="tech-pills" id="drawerStack"></ul>
+        <div class="drawer-cta-row">
+          <a id="drawerLiveLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-lime btn-sm" hidden>
+            LAUNCH LIVE APP ↗
+          </a>
+          <a id="drawerGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-olive btn-sm">
+            VIEW ON GITHUB ↗
+          </a>
+          <a href="#contact" class="lime-link" id="drawerDiscussLink">
+            Discuss this project ›
+          </a>
+        </div>
+      </section>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
